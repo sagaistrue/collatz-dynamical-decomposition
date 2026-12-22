@@ -1,0 +1,6 @@
+name = "collatz"
+defaultTargets = ["CollatzCore"]
+allowNonModules = true
+
+[[lean_lib]]
+name = "CollatzCore"
